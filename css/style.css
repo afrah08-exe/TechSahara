@@ -441,8 +441,8 @@ h6,
   }
 }
 .brand-logo{
-  width:64px;
-  height:64px;
+  width:48px;
+  height:48px;
   object-fit:contain;
   flex-shrink:0;
 }
