@@ -8,12 +8,77 @@ topics:[["ಸಂವಹನ","ಕರೆ, ಸಂದೇಶ ಮತ್ತು ವಿಡ
 };
 const X={en:{startL:"Start lesson",prev:"Previous",next:"Next step",rep:"Repeat",lno:"Lesson {n}",mins:"{n} mins",fin:"Finish lesson",soon:"This lesson is coming soon.",backT:"Back to topic",ok:"Correct! Press Next step.",stepN:"Step {n} of {m}"},hi:{startL:"पाठ शुरू करें",prev:"पिछला",next:"अगला चरण",rep:"दोहराएँ",lno:"पाठ {n}",mins:"{n} मिनट",fin:"पाठ पूरा करें",soon:"यह पाठ जल्द आ रहा है।",backT:"विषय पर वापस",ok:"सही! अगला चरण दबाएँ।",stepN:"चरण {n} / {m}"},kn:{startL:"ಪಾಠ ಆರಂಭಿಸಿ",prev:"ಹಿಂದಿನ",next:"ಮುಂದಿನ ಹಂತ",rep:"ಪುನರಾವರ್ತಿಸಿ",lno:"ಪಾಠ {n}",mins:"{n} ನಿಮಿಷ",fin:"ಪಾಠ ಮುಗಿಸಿ",soon:"ಈ ಪಾಠ ಶೀಘ್ರದಲ್ಲಿ ಬರಲಿದೆ.",backT:"ವಿಷಯಕ್ಕೆ ಹಿಂತಿರುಗಿ",ok:"ಸರಿ! ಮುಂದಿನ ಹಂತ ಒತ್ತಿ.",stepN:"ಹಂತ {n} / {m}"}};
 
-const E={practice:"Practice",intro:"Introduction",recap:"Recap",begin:"Begin",prog:"{n} of {m} tutorials completed",done:"Done",
-accT:"Built for comfort",a1:"Large text",a1p:"Choose A, A+ or A++ at any time.",a2:"Voice guide",a2p:"Every step can be read aloud and repeated.",a3:"No pressure",a3p:"Practice phones cannot make mistakes. No login needed.",
-pTitle2:"Practice activities",q1:"1. Multiple-choice questions",q2:"2. Match the app icon",q3:"3. Choose the next step",good:"Correct!",nope:"Not quite. Try again.",safe:"Practice only. Never type a real PIN, OTP or password."};
+const E={
+en:{
+  practice:"Practice",
+  intro:"Introduction",
+  recap:"Recap",
+  begin:"Begin",
+  prog:"{n} of {m} tutorials completed",
+  done:"Done",
+  accT:"Built for comfort",
+  a1:"Large text",
+  a1p:"Choose A, A+ or A++ at any time.",
+  a2:"Voice guide",
+  a2p:"Every step can be read aloud and repeated.",
+  a3:"No pressure",
+  a3p:"Practice phones cannot make mistakes. No login needed.",
+  pTitle2:"Practice activities",
+  q1:"1. Multiple-choice questions",
+  q2:"2. Match the app icon",
+  q3:"3. Choose the next step",
+  good:"Correct!",
+  nope:"Not quite. Try again.",
+  safe:"Practice only. Never type a real PIN, OTP or password."
+},
+hi:{
+  practice:"अभ्यास",
+  intro:"परिचय",
+  recap:"दोहराव",
+  begin:"शुरू करें",
+  prog:"{m} में से {n} पाठ पूरे हुए",
+  done:"पूरा हुआ",
+  accT:"आपकी सुविधा के लिए",
+  a1:"बड़े अक्षर",
+  a1p:"कभी भी A, A+ या A++ चुनें।",
+  a2:"आवाज़ में मार्गदर्शन",
+  a2p:"हर चरण को सुनें और जितनी बार चाहें दोहराएँ।",
+  a3:"बिना किसी दबाव के",
+  a3p:"यह अभ्यास फ़ोन है। यहाँ कोई गलती नहीं होगी। लॉगिन की ज़रूरत नहीं।",
+  pTitle2:"अभ्यास गतिविधियाँ",
+  q1:"1. सही उत्तर चुनें",
+  q2:"2. ऐप के आइकन पहचानें",
+  q3:"3. अगला चरण चुनें",
+  good:"सही जवाब!",
+  nope:"सही नहीं है। फिर कोशिश करें।",
+  safe:"केवल अभ्यास के लिए। असली PIN, OTP या पासवर्ड कभी न डालें।"
+},
+kn:{
+  practice:"ಅಭ್ಯಾಸ",
+  intro:"ಪರಿಚಯ",
+  recap:"ಮರುಪರಿಶೀಲನೆ",
+  begin:"ಆರಂಭಿಸಿ",
+  prog:"{m} ಪಾಠಗಳಲ್ಲಿ {n} ಪೂರ್ಣಗೊಂಡಿವೆ",
+  done:"ಪೂರ್ಣಗೊಂಡಿದೆ",
+  accT:"ನಿಮ್ಮ ಅನುಕೂಲಕ್ಕಾಗಿ",
+  a1:"ದೊಡ್ಡ ಅಕ್ಷರಗಳು",
+  a1p:"ಯಾವುದೇ ಸಮಯದಲ್ಲಿ A, A+ ಅಥವಾ A++ ಆಯ್ಕೆಮಾಡಿ.",
+  a2:"ಧ್ವನಿ ಮಾರ್ಗದರ್ಶಿ",
+  a2p:"ಪ್ರತಿ ಹಂತವನ್ನು ಕೇಳಿ, ಬೇಕಾದಷ್ಟು ಬಾರಿ ಪುನರಾವರ್ತಿಸಿ.",
+  a3:"ಯಾವುದೇ ಒತ್ತಡವಿಲ್ಲ",
+  a3p:"ಇದು ಅಭ್ಯಾಸದ ಫೋನ್. ಇಲ್ಲಿ ತಪ್ಪು ಮಾಡುವ ಭಯ ಬೇಡ. ಲಾಗಿನ್ ಅಗತ್ಯವಿಲ್ಲ.",
+  pTitle2:"ಅಭ್ಯಾಸ ಚಟುವಟಿಕೆಗಳು",
+  q1:"1. ಸರಿಯಾದ ಉತ್ತರ ಆಯ್ಕೆಮಾಡಿ",
+  q2:"2. ಆ್ಯಪ್ ಐಕಾನ್ ಗುರುತಿಸಿ",
+  q3:"3. ಮುಂದಿನ ಹಂತ ಆಯ್ಕೆಮಾಡಿ",
+  good:"ಸರಿಯಾದ ಉತ್ತರ!",
+  nope:"ಸರಿಯಿಲ್ಲ. ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.",
+  safe:"ಅಭ್ಯಾಸಕ್ಕಾಗಿ ಮಾತ್ರ. ನಿಜವಾದ PIN, OTP ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಬೇಡಿ."
+}
+};
 let lang=localStorage.getItem("ts_lang")||"en";
-const t=k=>T[lang][k];
-const et=k=>X[lang][k]||E[k]||k;
-const xt=(k,o={})=>et(k).replace(/\{(\w)\}/g,(_,c)=>o[c]);
+const t=k=>T[lang][k]??T.en[k]??k;
+const et=k=>X[lang][k]??E[lang][k]??E.en[k]??k;
+const xt=(k,o={})=>et(k).replace(/\{(\w+)\}/g,(_,c)=>o[c]??"");
 function say(x){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(x);u.lang={en:"en-IN",hi:"hi-IN",kn:"kn-IN"}[lang];u.rate=.8;speechSynthesis.speak(u)}catch(e){}}
 const $=s=>document.querySelector(s);

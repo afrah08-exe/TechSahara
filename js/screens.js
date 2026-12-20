@@ -11,8 +11,42 @@ const CC=["#5B7DB1","#C0617A","#7A8B3C"];
 const MAP=r=>`<svg class="map" viewBox="0 0 270 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="270" height="400" fill="#EAE6DA"/><path d="M0 300C60 260 120 330 270 280V340C140 380 60 310 0 350Z" fill="#A9D3F0"/><rect x="175" y="30" width="80" height="70" rx="8" fill="#C7E3BC"/><rect x="15" y="145" width="65" height="60" rx="8" fill="#C7E3BC"/><path d="M0 120H270M0 230H270M95 0V400M190 0V400M0 60L270 190" stroke="#fff" stroke-width="9" fill="none"/><path d="M0 120H270M95 0V400" stroke="#F6D77A" stroke-width="3" fill="none"/>${r?'<path d="M45 330C70 250 130 210 190 120" stroke="#2F6FDE" stroke-width="5" fill="none" stroke-linecap="round"/>':""}<circle cx="190" cy="120" r="7" fill="#E53935"/></svg>`;
 const sw=on=>`<span class="sw${on?" on":""}"></span>`;
 const SCR={
-H:h=>{const A=[["chat","#25D366","WhatsApp"],["rupee","#5F259F","PhonePe"],["pin","#fff","Maps","#E53935"],["gear","#6B7785","Settings"],["cam","#2B2F36","Camera"],["play","#E53935","YouTube"],["phone","#1FA463","Phone"],["user","#2F6FDE","Contacts"]];
- return PH("transparent",`<div class="wd"><b>10:30</b><span>Saturday, 19 December</span></div><div class="gs">${ico("search","#5F6B73",16)} Search</div><div class="ag">${A.map((a,i)=>`<button ${h(i)}><span class="ai" style="background:${a[1]}">${ico(a[0],a[3]||"#fff",26)}</span><small>${a[2]}</small></button>`).join("")}</div>`,"#fff","linear-gradient(170deg,#2B4C7E,#7FA6D6)")},
+
+
+H:h=>{
+ const A=[
+  ["chat","#25D366","WhatsApp"],
+  ["rupee","#5F259F","PhonePe"],
+  ["pin","#E53935","Maps"],
+  ["gear","#6B7785","Settings"],
+  ["cam","#2B2F36","Camera"],
+  ["play","#E53935","YouTube"],
+  ["phone","#1FA463","Phone"],
+  ["user","#2F6FDE","Contacts"]
+ ];
+
+ return PH("#fff",`
+  <div class="android-home">
+   <div class="home-date">
+    <b>10:30</b>
+    <span>Saturday, 19 December</span>
+   </div>
+
+   <div class="android-apps">
+    ${A.map((a,i)=>`
+     <button ${h(i)}>
+      <span class="ai" style="background:${a[1]}">
+       ${ico(a[0],"#fff",26)}
+      </span>
+      <small>${a[2]}</small>
+     </button>
+    `).join("")}
+   </div>
+  </div>
+ `,"#243B5A","#FAFAF7");
+},
+
+
 W:h=>PH("#128C7E",ab("WhatsApp","#128C7E",ico("search")+ico("gear"))+`<div class="tabs"><b>Chats</b><span>Updates</span><span>Calls</span></div>`+[["Ramesh (Son)","Have you eaten?","10:12"],["Sunita (Daughter)","Sent a photo","9:40"],["Neighbour Gupta","See you at 5","Yesterday"]].map((c,i)=>rw(h,i,av(c[0][0],CC[i],46),c[0],c[1],`<small>${c[2]}</small>`)).join("")+`<span class="fab" style="background:#25D366">${ico("chat")}</span>`),
 C:h=>PH("#128C7E",`<div class="ab" style="background:#128C7E"><span>‹</span>${av("F","#5B7DB1",32)}<b>Family chat</b><button ${h(1)}>${ico("video")}</button>${ico("phone")}</div><div class="chat"><p class="bb">Namaste! Did you have lunch?</p><p class="bb me">Yes, I did. Thank you!</p></div><div class="comp"><div class="in"><button ${h(0)}>Message</button><button ${h(3)}>${ico("send","#128C7E",18)}</button></div><button ${h(2,"rb")} style="background:#128C7E">${ico("mic")}</button></div>`),
 P:h=>PH("#fff",`<div class="ab" style="color:#1F2429"><b>Favourites</b></div>`+["Ramesh (Son)|+91 98450 11111","Sunita (Daughter)|+91 98450 22222","Dr. Mehta|+91 80 2345 6789"].map((s,i)=>rw(h,i,av(s[0][0],CC[i],42),s.split("|")[0],s.split("|")[1],ico("phone","#1FA463",20))).join("")),
