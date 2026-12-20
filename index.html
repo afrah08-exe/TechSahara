@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TechSahara – Technology with a touch of care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#home"><span class="logo"><i></i></span><span><b>TechSahara</b><small data-t="tag"></small></span></a>
+<nav><a href="#home" id="n-home" data-t="home"></a><a href="#explore" id="n-explore" data-t="explore"></a><a href="#practice" id="n-practice" data-e="practice"></a></nav>
+<div class="seg" role="group" aria-label="Text size"><button data-s="0" aria-pressed="true">A</button><button data-s="1" aria-pressed="false">A+</button><button data-s="2" aria-pressed="false">A++</button></div>
+<div class="seg" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="hi">हिन्दी</button><button data-l="kn">ಕನ್ನಡ</button></div>
+</div></header>
+<main>
+<div class="view" id="home">
+ <div class="hero"><div><div class="note" data-t="badge"></div><h1 data-t="h1"></h1><p data-t="lead"></p><a class="btn" href="#explore" data-t="start"></a></div>
+ <div><span class="meta" id="ptxt"></span><progress id="pbar" value="0" max="19"></progress></div></div>
+ <section><h2 data-t="eTitle"></h2><p class="sub" data-t="eSub"></p><div class="topics" id="topics2"></div></section>
+ <section><h2 data-t="howT"></h2><p class="sub" data-t="howS"></p><div class="steps"><div><h3 data-t="h1a"></h3><p data-t="p1a"></p></div><div><h3 data-t="h2a"></h3><p data-t="p2a"></p></div><div><h3 data-t="h3a"></h3><p data-t="p3a"></p></div></div></section>
+ <section><h2 data-e="accT"></h2><div class="three" style="margin-top:1.5rem"><div><h3 data-e="a1"></h3><p data-e="a1p"></p></div><div><h3 data-e="a2"></h3><p data-e="a2p"></p></div><div><h3 data-e="a3"></h3><p data-e="a3p"></p></div></div></section>
+ <section class="care"><div><h2 data-t="helpT"></h2><p data-t="helpP"></p></div><button class="btn coral" id="listen2" data-t="listen"></button></section>
+</div>
+<div class="view" id="explore"><h2 data-t="eTitle"></h2><p class="sub" data-t="eSub"></p><div class="topics" id="topics"></div></div>
+<div class="view" id="topic"></div>
+<div class="view" id="lesson"></div>
+<div class="view" id="practice"></div>
+</main>
+<footer><span><b>TechSahara</b> – <span data-t="foot"></span></span><a href="#home" data-t="back"></a></footer>
+<script src="js/language.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/tutorials.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
